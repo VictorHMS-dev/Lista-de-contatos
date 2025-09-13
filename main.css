@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: #E7E7E7;
+    padding-top: 80px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+header img {
+    height: 40px;
+    margin-right: 16px;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+form {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+form input {
+    flex: 1;
+    min-width: 200px;
+    font-size: 18px;
+    padding: 8px;
+    border: none;
+    border-bottom: 2px solid #000;
+}
+
+form button {
+    background-color: #0DA70D;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    padding: 10px 16px;
+}
+
+form button:hover {
+    background-color: #0b8a0b;
+    transition: background 0.3s ease;
+}
+
+/* Campo de busca */
+#busca-contato {
+    width: 100%;
+    font-size: 16px;
+    padding: 10px;
+    margin: 20px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th {
+    border-bottom: 2px solid black;
+    padding: 12px;
+    font-size: 18px;
+    text-align: left;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.3);
+    font-size: 16px;
+}
+
+.btn-editar, .btn-excluir {
+    border: none;
+    padding: 6px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 14px;
+    margin: 2px;
+}
+
+.btn-editar {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.btn-editar:hover {
+    background-color: #0a58ca;
+    transition: background 0.3s ease;
+}
+
+.btn-excluir {
+    background-color: #c90d0d;
+    color: white;
+}
+
+.btn-excluir:hover {
+    background-color: #a10a0a;
+    transition: background 0.3s ease;
+}
